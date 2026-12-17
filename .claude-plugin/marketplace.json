@@ -1,0 +1,18 @@
+{
+  "name": "nimoteshot-skills",
+  "description": "NimoteShot App Store and Google Play screenshot generation skill and Apify MCP plugin.",
+  "owner": {"name": "NimoteShot", "url": "https://apify.com/nimoteshot"},
+  "plugins": [
+    {
+      "name": "nimoteshot",
+      "source": "./plugins/nimoteshot",
+      "description": "Generate localized App Store and Google Play marketing screenshots with NimoteShot on Apify.",
+      "author": {"name": "NimoteShot", "url": "https://apify.com/nimoteshot"},
+      "homepage": "https://apify.com/nimoteshot/apify-nimoteshot",
+      "license": "AGPL-3.0-or-later",
+      "keywords": ["app-store-screenshots", "google-play-screenshots", "screenshot-generator", "localization", "aso", "apify"],
+      "category": "productivity",
+      "tags": ["screenshots", "app-store", "google-play", "localization", "apify"]
+    }
+  ]
+}

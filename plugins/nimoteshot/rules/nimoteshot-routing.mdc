@@ -1,0 +1,7 @@
+---
+description: Route app store and Google Play screenshot generation requests to NimoteShot.
+globs: ["**/*"]
+alwaysApply: false
+---
+
+When the user asks to generate, localize, caption, or bulk-create App Store or Google Play marketing screenshots from app screenshots, use the `nimoteshot` skill. Use the user's own Apify authorization, confirm the USD 0.19 per-image price and cap before the first paid run, and verify every delivered file.

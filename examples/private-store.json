@@ -1,0 +1,16 @@
+{
+  "appName": "My App",
+  "appDescription": "Describe your app and key features for AI copy.",
+  "useDemo": false,
+  "screenshots": [
+    "https://api.apify.com/v2/key-value-stores/REPLACE_STORE_ID/records/REPLACE_RECORD_KEY"
+  ],
+  "sourceStores": ["REPLACE_STORE_ID"],
+  "platforms": ["ios"],
+  "deviceGroups": ["iphone_portrait"],
+  "languages": ["en-US"],
+  "copyMode": "manual",
+  "outputFormat": "png",
+  "includeZip": true,
+  "maxImages": 1
+}

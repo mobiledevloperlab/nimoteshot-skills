@@ -1,0 +1,15 @@
+{
+  "appName": "My App",
+  "appDescription": "Describe your app and key features for AI copy.",
+  "useDemo": false,
+  "localUpload": true,
+  "screenshots": [],
+  "sourceStores": [],
+  "platforms": ["ios"],
+  "deviceGroups": ["iphone_portrait"],
+  "languages": ["en-US"],
+  "copyMode": "manual",
+  "outputFormat": "png",
+  "includeZip": true,
+  "maxImages": 1
+}

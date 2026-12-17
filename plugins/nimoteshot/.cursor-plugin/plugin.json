@@ -1,0 +1,11 @@
+{
+  "name": "nimoteshot",
+  "description": "Generate localized App Store and Google Play marketing screenshots from app screenshots with NimoteShot on Apify.",
+  "version": "0.1.0",
+  "repository": "https://github.com/mobiledevloperlab/nimoteshot-skills",
+  "author": {"name": "NimoteShot", "url": "https://apify.com/nimoteshot"},
+  "logo": "assets/logo.svg",
+  "homepage": "https://apify.com/nimoteshot/apify-nimoteshot",
+  "license": "AGPL-3.0-or-later",
+  "keywords": ["app-store-screenshots", "google-play-screenshots", "screenshot-generator", "localization", "apify"]
+}

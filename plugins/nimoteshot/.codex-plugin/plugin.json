@@ -1,0 +1,32 @@
+{
+  "name": "nimoteshot",
+  "version": "0.1.0",
+  "description": "Generate localized App Store and Google Play marketing screenshots from app screenshots with NimoteShot on Apify.",
+  "author": {
+    "name": "NimoteShot",
+    "url": "https://apify.com/nimoteshot"
+  },
+  "homepage": "https://apify.com/nimoteshot/apify-nimoteshot",
+  "repository": "https://github.com/mobiledevloperlab/nimoteshot-skills",
+  "license": "AGPL-3.0-or-later",
+  "keywords": ["app store screenshots", "google play screenshots", "screenshot generator", "localization", "apify"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "NimoteShot Screenshot Generator",
+    "shortDescription": "Generate localized App Store and Google Play screenshots",
+    "longDescription": "Turn app screenshots into localized App Store and Google Play marketing screenshots for iPhone, iPad, and Android with manual or AI copy, PNG/JPEG and ZIP export.",
+    "developerName": "NimoteShot",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "Generate a localized App Store screenshot for my iPhone app and return PNG and ZIP download links.",
+      "Create Google Play screenshots for my Android app with AI headlines and subtitles, capped at USD 0.19."
+    ],
+    "websiteURL": "https://apify.com/nimoteshot/apify-nimoteshot",
+    "privacyPolicyURL": "https://github.com/mobiledevloperlab/nimoteshot-skills/blob/main/docs/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/mobiledevloperlab/nimoteshot-skills/blob/main/docs/TERMS.md",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.svg"
+  }
+}

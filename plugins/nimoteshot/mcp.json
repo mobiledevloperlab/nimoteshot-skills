@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "apify": {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?client=nimoteshot+openai+plugin",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://console.apify.com/authorize/oauth",
+            "tokenUrl": "https://console-backend.apify.com/oauth/apps/token",
+            "registrationUrl": "https://console-backend.apify.com/oauth/apps",
+            "client": {"mode": "dcr"},
+            "baseScopes": ["openid", "profile", "email", "full_api_access"]
+          }
+        }
+      }
+    }
+  }
+}

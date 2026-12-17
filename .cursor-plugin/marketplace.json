@@ -1,0 +1,11 @@
+{
+  "name": "nimoteshot-skills",
+  "owner": {"name": "NimoteShot", "url": "https://apify.com/nimoteshot"},
+  "plugins": [
+    {
+      "name": "nimoteshot",
+      "source": "plugins/nimoteshot",
+      "description": "Generate localized App Store and Google Play marketing screenshots with NimoteShot on Apify."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "appName": "Daymark",
+  "appDescription": "A daily planner for time blocking, focus sessions, and task management.",
+  "targetAudience": "Busy professionals and students who want a calmer daily plan.",
+  "useDemo": true,
+  "platforms": ["ios"],
+  "deviceGroups": ["iphone_portrait"],
+  "languages": ["en-US"],
+  "copyMode": "ai",
+  "allowManualFallback": false,
+  "outputFormat": "png",
+  "includeZip": true,
+  "maxImages": 1
+}

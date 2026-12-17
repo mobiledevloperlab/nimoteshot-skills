@@ -1,0 +1,12 @@
+{
+  "appName": "Daymark",
+  "appDescription": "A daily planner for time blocking and task management.",
+  "useDemo": true,
+  "platforms": ["ios", "android"],
+  "deviceGroups": ["iphone_portrait", "android_portrait"],
+  "languages": ["en-US", "ja-JP"],
+  "copyMode": "manual",
+  "outputFormat": "png",
+  "includeZip": true,
+  "maxImages": 4
+}

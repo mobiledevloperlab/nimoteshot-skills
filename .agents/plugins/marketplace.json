@@ -1,0 +1,12 @@
+{
+  "name": "nimoteshot-plugins",
+  "interface": {"displayName": "NimoteShot Plugins"},
+  "plugins": [
+    {
+      "name": "nimoteshot",
+      "source": {"source": "local", "path": "./plugins/nimoteshot"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    }
+  ]
+}
