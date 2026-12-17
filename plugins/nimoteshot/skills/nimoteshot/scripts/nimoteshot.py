@@ -51,7 +51,8 @@ def request(method, url, body=None, headers=None, raw=False, retries=4):
 def api(method, path, data=None, raw=False):
     body = json.dumps(data).encode() if data is not None else None
     headers = {"Content-Type": "application/json"} if body is not None else None
-    return request(method, API_BASE + path, body, headers, raw=raw)
+    _, payload = request(method, API_BASE + path, body, headers, raw=raw)
+    return payload
 
 
 def data_of(response):
@@ -107,25 +108,25 @@ def wait_upload(run_id, kvs_id, timeout=120):
 def download_outputs(run, output_dir):
     output_dir.mkdir(parents=True, exist_ok=True)
     kvs_id = run["defaultKeyValueStoreId"]
-    status, output_raw = api("GET", f"/key-value-stores/{kvs_id}/records/OUTPUT", raw=True)
+    output_raw = api("GET", f"/key-value-stores/{kvs_id}/records/OUTPUT", raw=True)
     output = json.loads(output_raw)
     (output_dir / "OUTPUT.json").write_bytes(output_raw)
-    status, manifest_raw = api("GET", f"/key-value-stores/{kvs_id}/records/MANIFEST", raw=True)
+    manifest_raw = api("GET", f"/key-value-stores/{kvs_id}/records/MANIFEST", raw=True)
     manifest = json.loads(manifest_raw)
     (output_dir / "MANIFEST.json").write_bytes(manifest_raw)
     downloaded = []
     if output.get("zipUrl"):
-        _, blob = api("GET", f"/key-value-stores/{kvs_id}/records/SCREENSHOTS.zip", raw=True)
+        blob = api("GET", f"/key-value-stores/{kvs_id}/records/SCREENSHOTS.zip", raw=True)
         (output_dir / "SCREENSHOTS.zip").write_bytes(blob)
         downloaded.append({"path": str(output_dir / "SCREENSHOTS.zip"), "bytes": len(blob)})
     for row in manifest.get("images", []):
-        _, blob = api("GET", f"/key-value-stores/{kvs_id}/records/{urllib.parse.quote(row['storageKey'], safe='')}", raw=True)
+        blob = api("GET", f"/key-value-stores/{kvs_id}/records/{urllib.parse.quote(row['storageKey'], safe='')}", raw=True)
         if hashlib.sha256(blob).hexdigest() != row["sha256"]:
             raise RuntimeError(f"SHA-256 mismatch for {row['fileName']}")
         target = output_dir / row["fileName"]
         target.write_bytes(blob)
         downloaded.append({"path": str(target), "bytes": len(blob), "sha256": row["sha256"]})
-    return output, manifest, downloaded
+    return manifest, downloaded
 
 
 def main():
@@ -187,9 +188,9 @@ def main():
             break
         time.sleep(1)
     kvs_id = run["defaultKeyValueStoreId"]
-    _, output_raw = api("GET", f"/key-value-stores/{kvs_id}/records/OUTPUT", raw=True)
+    output_raw = api("GET", f"/key-value-stores/{kvs_id}/records/OUTPUT", raw=True)
     output = json.loads(output_raw)
-    _, items = api("GET", f"/datasets/{run['defaultDatasetId']}/items?clean=true&format=json")
+    items = api("GET", f"/datasets/{run['defaultDatasetId']}/items?clean=true&format=json")
     result = {
         "runId": run_id,
         "status": run.get("status"),
@@ -203,7 +204,7 @@ def main():
         "datasetItems": len(items),
     }
     if args.download_dir:
-        _, manifest, downloaded = download_outputs(run, args.download_dir)
+        manifest, downloaded = download_outputs(run, args.download_dir)
         result["downloaded"] = downloaded
         result["manifestImages"] = len(manifest.get("images", []))
     print(json.dumps(result, indent=2, ensure_ascii=False))
