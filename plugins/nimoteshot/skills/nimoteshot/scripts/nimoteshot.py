@@ -182,9 +182,10 @@ def main():
         print(f"Uploaded {len(files)} screenshot(s) to private run storage.", file=sys.stderr)
     run = wait_terminal(run_id, args.timeout)
     # Event counts can lag slightly behind terminal run status.
-    for _ in range(15):
+    for _ in range(12):
         run = data_of(api("GET", f"/actor-runs/{run_id}"))
-        if run.get("chargedEventCounts"):
+        counts = run.get("chargedEventCounts") or {}
+        if any(int(value or 0) > 0 for value in counts.values()):
             break
         time.sleep(1)
     kvs_id = run["defaultKeyValueStoreId"]
