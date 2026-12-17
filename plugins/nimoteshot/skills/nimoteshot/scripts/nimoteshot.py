@@ -95,8 +95,8 @@ def wait_upload(run_id, kvs_id, timeout=120):
         if run.get("status") in TERMINAL:
             raise RuntimeError(f"Run ended before upload session was ready: {run.get('status')}")
         try:
-            record = data_of(api("GET", f"/key-value-stores/{kvs_id}/records/UPLOAD-SESSION"))
-            value = record.get("value") if isinstance(record, dict) else None
+            record = api("GET", f"/key-value-stores/{kvs_id}/records/UPLOAD-SESSION")
+            value = record.get("value", record) if isinstance(record, dict) else None
             if isinstance(value, dict) and value.get("uploadUrl"):
                 return value["uploadUrl"]
         except RuntimeError:
