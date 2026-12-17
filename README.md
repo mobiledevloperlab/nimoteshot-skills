@@ -121,12 +121,12 @@ python skills/nimoteshot/scripts/nimoteshot.py --budget 0.19 --download-dir ./ou
 
 ## Public Apify Tasks
 
-- [iPhone App Store Screenshot Generator](https://apify.com/nimoteshot/iphone-app-store-screenshot-generator)
-- [Android Google Play Screenshot Generator](https://apify.com/nimoteshot/android-google-play-screenshot-generator)
-- [iPad App Store Screenshot Generator](https://apify.com/nimoteshot/ipad-app-store-screenshot-generator)
-- [Multilingual App Screenshot Localizer](https://apify.com/nimoteshot/multilingual-app-screenshot-localizer)
-- [AI App Screenshot Copy Generator](https://apify.com/nimoteshot/ai-app-screenshot-copy-generator)
-- [Bulk App Screenshot Generator](https://apify.com/nimoteshot/bulk-app-screenshot-generator)
+- [iPhone App Store Screenshot Generator](https://apify.com/nimoteshot/apify-nimoteshot/examples/iphone-app-store-screenshot-generator)
+- [Android Google Play Screenshot Generator](https://apify.com/nimoteshot/apify-nimoteshot/examples/android-google-play-screenshot-generator)
+- [iPad App Store Screenshot Generator](https://apify.com/nimoteshot/apify-nimoteshot/examples/ipad-app-store-screenshot-generator)
+- [Multilingual App Screenshot Localizer](https://apify.com/nimoteshot/apify-nimoteshot/examples/multilingual-app-screenshot-localizer)
+- [AI App Screenshot Copy Generator](https://apify.com/nimoteshot/apify-nimoteshot/examples/ai-app-screenshot-copy-generator)
+- [Bulk App Screenshot Generator](https://apify.com/nimoteshot/apify-nimoteshot/examples/bulk-app-screenshot-generator)
 
 ## Repository layout
 
