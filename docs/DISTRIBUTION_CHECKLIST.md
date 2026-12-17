@@ -21,7 +21,7 @@ This checklist distinguishes what is live and automated from what requires a hum
 - [x] Validate SKILL.md frontmatter and install through `npx skills add` into temporary homes.
 - [x] Validate Codex marketplace add + plugin add using `codex plugin marketplace add` / `codex plugin add`.
 - [x] Validate `codex mcp add` writes a valid Apify MCP config.
-- [x] Execute the standard-library CLI against the production NimoteShot Actor with a local file, download PNG/ZIP, and verify SHA-256 + PPE event count.
+- [x] Execute the standard-library CLI against the production NimoteShot Actor with a local file, download PNG/ZIP, and verify SHA-256 + PPE event count. Results: `docs/TEST_REPORT.md`.
 - [x] Test Apify universal MCP `search-actors` over at least 20 user intents after metadata optimization.
 - [x] Create and run all six public Apify Tasks.
 
@@ -30,7 +30,7 @@ This checklist distinguishes what is live and automated from what requires a hum
 - [ ] **Anthropic Claude Code directory:** requires a paid claude.ai plan and submission from <https://claude.ai/directory/manage>. Follow [CLAUDE_CODE_MARKETPLACE.md](CLAUDE_CODE_MARKETPLACE.md). Own marketplace installation works immediately without review.
 - [ ] **OpenAI universal plugin directory:** requires a verified OpenAI organization/individual identity, Apps Management Write permission, review submission, five positive test cases, three negative test cases, and an accessible video walkthrough. Follow [OPENAI_PLUGIN_SUBMISSION.md](OPENAI_PLUGIN_SUBMISSION.md).
 - [ ] **OpenAI MCP variant domain verification:** the MCP variant points at `mcp.apify.com`; OpenAI requires serving a challenge token at `https://mcp.apify.com/.well-known/openai-apps-challenge`, which only Apify controls. Submit the skills-only archive first, or coordinate with Apify before submitting the MCP archive.
-- [ ] **Skills.sh listing:** public GitHub repository is installable immediately with `npx skills add mobiledevloperlab/nimoteshot-skills`. Verify `npx skills find nimoteshot` and public skills.sh indexing; follow [SKILLS_SH.md](SKILLS_SH.md) if indexing has not appeared.
+- [ ] **Skills.sh listing:** public GitHub repository is installable immediately with `npx skills add mobiledevloperlab/nimoteshot-skills`; `npx skills find nimoteshot` returned no results at test time. Follow [SKILLS_SH.md](SKILLS_SH.md) to request/verify indexing.
 - [ ] **Optional Codex/Cursor public marketplace curation:** repo marketplace is live; public featured placement is controlled by the platform.
 - [ ] **Apify Store quality/SEO review:** listing metadata and six public tasks are published via official API; monitor Apify quality score and search ranking weekly.
 
